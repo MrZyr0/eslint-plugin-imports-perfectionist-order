@@ -1320,6 +1320,34 @@ const jsTestCases = {
 const tsTestCases = {
 	valid: [
 		{
+			name: 'Handles complete import structure with type imports',
+			code: normalizeTestCode(`
+				import { ConsoleLogger } from '@nestjs/common';
+				import { ConfigModule } from '@nestjs/config';
+				import { NestFactory } from '@nestjs/core';
+				import { FastifyAdapter, type NestFastifyApplication } from '@nestjs/platform-fastify';
+				import process from 'process';
+				import { AppConfigService } from '@/config/app.config';
+				import { AppModule } from '@/app.module';
+				import { EXIT_CODE_GENERAL_ERROR } from '@/common/consts/app.exit-codes.const';
+				import {
+				  isPackageJsonFile,
+				  type PackageJson,
+				  safeReadJsonFileSync,
+				} from '@/common/utils/filesystem.helper';
+			`),
+			languageOptions: {
+				sourceType: 'module',
+				parser: tsParser,
+				parserOptions: {
+					ecmaVersion: 2022,
+					sourceType: 'module',
+					experimentalDecorators: true,
+					emitDecoratorMetadata: true,
+				},
+			},
+		},
+		{
 			name: 'TypeScript type imports',
 			code: normalizeTestCode(`
 				import type { Config } from './config';
