@@ -1,3 +1,10 @@
+## [1.1.1](https://github.com/MrZyr0/eslint-plugin-imports-perfectionist-order/compare/v1.1.0...v1.1.1) (2025-12-08)
+
+
+### Bug Fixes
+
+* false positive on multi-line destructured import with trailing comma ([81c6cbe](https://github.com/MrZyr0/eslint-plugin-imports-perfectionist-order/commit/81c6cbe71ba0c8806059b745fd1dfcd9ff46dad3))
+
 ## [1.1.1-develop.1](https://github.com/MrZyr0/eslint-plugin-imports-perfectionist-order/compare/v1.1.0...v1.1.1-develop.1) (2025-12-08)
 
 
